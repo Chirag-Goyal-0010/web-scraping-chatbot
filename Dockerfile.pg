@@ -1,0 +1,14 @@
+FROM postgres:15
+
+RUN apt-get update && apt-get install -y \
+    git \
+    build-essential \
+    postgresql-server-dev-15 \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN git clone --branch v0.8.0 https://github.com/pgvector/pgvector.git /pgvector
+
+WORKDIR /pgvector
+
+RUN make
+RUN make install PG_CONFIG=/usr/lib/postgresql/15/bin/pg_config
