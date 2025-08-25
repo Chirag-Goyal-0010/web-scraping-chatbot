@@ -10,9 +10,21 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_08_20_124822) do
+ActiveRecord::Schema[8.0].define(version: 2025_08_21_130327) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
   enable_extension "vector"
 
+# Could not dump table "documents" because of following StandardError
+#   Unknown type 'vector' for column 'embedding'
+
+
+  create_table "websites", force: :cascade do |t|
+    t.string "url"
+    t.datetime "scraped_at"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
+
+  add_foreign_key "documents", "websites"
 end

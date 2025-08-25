@@ -7,4 +7,7 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+  
+  # Add your similarity search route here:
+  post "similarity_search", to: "similarity_search#create"
 end

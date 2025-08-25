@@ -9,11 +9,11 @@ gem "puma", ">= 5.0"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 # gem "jbuilder"
 
-gem 'pgvector'
-gem 'httparty'     # for HTTP requests (scraping & OpenAI)
-gem 'dotenv-rails' # for env variables
-gem 'nokogiri'     # for scraping HTML content
-
+gem "pgvector"
+gem "httparty"     # for HTTP requests (scraping & OpenAI)
+gem "dotenv-rails" # for env variables
+gem "nokogiri"     # for scraping HTML content
+gem "openai", "~> 0.19.0"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
@@ -51,3 +51,9 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
 end
+
+group :development, :test do
+  gem "rspec-rails"
+end
+
+gem "rubocop", "~> 1.79", require: false
