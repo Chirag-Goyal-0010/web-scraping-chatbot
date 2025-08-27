@@ -165,7 +165,7 @@ GEM
       racc (~> 1.4)
     nokogiri (1.18.9-x86_64-linux-gnu)
       racc (~> 1.4)
-    openai (0.19.0)
+    openai (0.20.0)
       connection_pool
     ostruct (0.6.3)
     parallel (1.27.0)
@@ -333,7 +333,7 @@ DEPENDENCIES
   httparty
   kamal
   nokogiri
-  openai (~> 0.19.0)
+  openai (~> 0.20.0)
   pg (~> 1.1)
   pgvector
   puma (>= 5.0)
