@@ -56,4 +56,4 @@ group :development, :test do
   gem "rspec-rails"
 end
 
-gem "rubocop", "~> 1.79", require: false
+gem "rubocop", "~> 1.80", require: false
